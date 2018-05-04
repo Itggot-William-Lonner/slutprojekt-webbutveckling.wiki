@@ -23,3 +23,17 @@ Det är svårt att använda stasis och scass när man är ny med det så jag st�
 
 ### Vad ska jag göra nästa gång?
 Jag ska fortsätta med min hemsida och se till så att dropdown-menun fungerar som den ska.
+
+## 2018-05-04
+
+### Vad har jag gjort idag?
+- Fått min dropdown-menu att fungera.
+- Blivit klar med min header och footer.
+- Blivit nästan klar med news-sidan.
+- Strukturerat upp min kod.
+
+### Vad gick bra/dåligt?
+Det som gick bra idag var att jag inte stötte på något problem och att jag hade lärt mig hur man implementerar dropdown-menun. Jag fick gjort mycket och kan enkelt fortsätta nästa gång.
+
+### Vad ska jag göra nästa gång?
+Nästa gång ska jag bli klar med news-sidan, göra alla "mer info" knappar under varje article och se till att ha fixat en bakgrundsbild till bodyn. Sedan fortsätta utveckla alla resterande sidor på hemsidan. 
