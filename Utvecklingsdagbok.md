@@ -37,3 +37,16 @@ Det som gick bra idag var att jag inte stötte på något problem och att jag ha
 
 ### Vad ska jag göra nästa gång?
 Nästa gång ska jag bli klar med news-sidan, göra alla "mer info" knappar under varje article och se till att ha fixat en bakgrundsbild till bodyn. Sedan fortsätta utveckla alla resterande sidor på hemsidan. 
+
+## 2018-05-16
+
+### Vad har jag gjort idag?
+- Gjort alla knappar till alla articles.
+- Fixat nyhetsrubriker.
+- Fixat en body-background.
+
+### Vad gick bra/dåligt?
+Det som gick bra var att jag fick allt att se ut som jag ville men det tog tid att fixa bilderna så att de var i rätt storlek. 
+
+### Vad ska jag göra nästa gång?
+Jag ska fortsätta med att utveckla de olika sidorna på min hemsida.
