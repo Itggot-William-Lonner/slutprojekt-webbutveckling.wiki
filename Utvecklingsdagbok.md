@@ -48,13 +48,18 @@ Nästa gång ska jag bli klar med news-sidan, göra alla "mer info" knappar unde
 ### Vad gick bra/dåligt?
 Det som gick bra var att jag fick allt att se ut som jag ville men det tog tid att fixa bilderna så att de var i rätt storlek.
 
-## 2018-05-18
-### Vad har jag gjort idag?
-
-### Vad gick bra/dåligt?
-
-### Vad ska jag göra nästa gång?
- 
-
 ### Vad ska jag göra nästa gång?
 Jag ska fortsätta med att utveckla de olika sidorna på min hemsida.
+
+## 2018-05-18
+
+### Vad har jag gjort idag?
+- Gjort klart alla olika siter med exempel på varje sida av vad de gör.
+- Fixat bakgrund och ändrat färgerna.
+- Gjort knappar för instagram och facebook.
+
+### Vad gick bra/dåligt?
+Det som gick bra var att resultatet blev bra. Jag tycker att min kod är enkel och att allt sitter nu när jag kodar som gör att inget längre är särskilt svårt att göra. Frågan är bara vad ska jag göra och hur ska det se ut?
+
+### Vad ska jag göra nästa gång?
+ Nästa gång ska jag finslipa min hemsida, göra klart de sista sidorna och fixa spritesheet. Sedan göra olika mediaqueries. 
