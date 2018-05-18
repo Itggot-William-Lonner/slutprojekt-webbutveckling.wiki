@@ -46,7 +46,15 @@ Nästa gång ska jag bli klar med news-sidan, göra alla "mer info" knappar unde
 - Fixat en body-background.
 
 ### Vad gick bra/dåligt?
-Det som gick bra var att jag fick allt att se ut som jag ville men det tog tid att fixa bilderna så att de var i rätt storlek. 
+Det som gick bra var att jag fick allt att se ut som jag ville men det tog tid att fixa bilderna så att de var i rätt storlek.
+
+## 2018-05-18
+### Vad har jag gjort idag?
+
+### Vad gick bra/dåligt?
+
+### Vad ska jag göra nästa gång?
+ 
 
 ### Vad ska jag göra nästa gång?
 Jag ska fortsätta med att utveckla de olika sidorna på min hemsida.
