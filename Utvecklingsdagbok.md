@@ -62,4 +62,17 @@ Jag ska fortsätta med att utveckla de olika sidorna på min hemsida.
 Det som gick bra var att resultatet blev bra. Jag tycker att min kod är enkel och att allt sitter nu när jag kodar som gör att inget längre är särskilt svårt att göra. Frågan är bara vad ska jag göra och hur ska det se ut?
 
 ### Vad ska jag göra nästa gång?
- Nästa gång ska jag finslipa min hemsida, göra klart de sista sidorna och fixa spritesheet. Sedan göra olika mediaqueries. 
+ Nästa gång ska jag finslipa min hemsida, göra klart de sista sidorna och fixa spritesheet. Sedan göra olika mediaqueries.
+
+## 2018-05-25
+
+### Vad har jag gjort idag?
+- Gjorde mobilanpassat med mediaqueries.
+- Gjorde bilder anpassat efter detta.
+- Applicerade sprites.
+
+### Vad gick bra/dåligt?
+Det gick bra att få mediaqueries att fungera men det var mycket arbete som krävdes.
+
+Vad ska jag ta med mig?
+Jag har kämpat hårt med hela mitt arbete med hemsidan och känner att jag har fått gjort många nya saker som jag har använt på hemsidan. Jag tycker att det har vart svårt att hinna klart i tid och att få allt att se snyggt ut på både mobil och dator. Men nu i framtiden tar jag med mig allt och kan i framtiden göra snygga hemsidor. 
